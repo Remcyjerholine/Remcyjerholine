@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Remcy 👋  
 
-<!--
-**Remcyjerholine/Remcyjerholine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 1st Year AI & ML Student  
+💻 Learning Python, Machine Learning & AI  
+📍 Sri Sairam Engineering College  
 
-Here are some ideas to get you started:
+### 🛠 Skills
+- Python  
+- Basics of Machine Learning  
+- AI fundamentals  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Projects
+- Machine Learning notebooks  
+- Python practice projects  
+
+✨ Actively looking for internships
