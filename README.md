@@ -1,12 +1,12 @@
 ## Hi, I'm Remcy 👋  
 
-🎓 1st Year AI & ML Student  
+🎓 3rd Year AI & ML Student  
 💻 Learning Python, Machine Learning & AI  
 📍 Sri Sairam Engineering College  
 
 ### 🛠 Skills
 - Python  
-- Basics of Machine Learning  
+- Advanced of Machine Learning  
 - AI fundamentals  
 
 ### 📂 Projects
